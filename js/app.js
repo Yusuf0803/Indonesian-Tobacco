@@ -10,7 +10,7 @@ const products = [
         id: 1,
         name: "Menoro Coklat",
         category: "Kretek",
-        description: "Menoro Coklat, rokok produksi kudus, lihat kontak informasi jika anda ingin bertanya terkait produk atau membelinya, hubungi kami melalui Facebook atau Email.",
+        description: "Temukan berbagai informasi mengenai produk kami melalui katalog yang tersedia. Jika Anda memiliki pertanyaan lebih lanjut, membutuhkan informasi detail mengenai produk, atau ingin melakukan pemesanan, silakan hubungi kami melalui Facebook atau Email yang tercantum pada halaman kontak. Kami siap membantu memberikan informasi yang Anda butuhkan.",
         image: "assets/products/Menoro Coklat.jpeg"
     },
     // {
@@ -24,7 +24,7 @@ const products = [
         id: 2,
         name: "Klise",
         category: "Filter",
-        description: "Klise, rokok produksi Jawa Timur, lihat kontak informasi jika anda ingin bertanya terkait produk atau membelinya, hubungi kami melalui Facebook atau Email.",
+        description: "Temukan berbagai informasi mengenai produk kami melalui katalog yang tersedia. Jika Anda memiliki pertanyaan lebih lanjut, membutuhkan informasi detail mengenai produk, atau ingin melakukan pemesanan, silakan hubungi kami melalui Facebook atau Email yang tercantum pada halaman kontak. Kami siap membantu memberikan informasi yang Anda butuhkan.",
         image: "assets/products/Klise.jpeg"
     }
 ];
